@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Code Search"
+  short_description: "Use the GitHubCodeSearch MCP server effectively."
+  default_prompt: "Use the GitHubCodeSearch MCP server to discover repositories, build quota-efficient searches, and analyze local code evidence."

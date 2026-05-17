@@ -1,0 +1,6 @@
+.DS_Store
+/githubcodesearch
+/dist/
+/bin/
+*.test
+coverage.out

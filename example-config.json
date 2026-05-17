@@ -1,0 +1,13 @@
+{
+  "github": {
+    "tokenEnv": "GITHUB_TOKEN"
+  },
+  "zoekt": {
+    "enabled": false,
+    "indexDir": "~/.githubcodesearch/cache/zoekt"
+  },
+  "corpus": {
+    "repoCacheDir": "~/.githubcodesearch/cache/repos",
+    "metadataDb": "~/.githubcodesearch/cache/metadata.sqlite"
+  }
+}
